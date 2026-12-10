@@ -1,233 +1,222 @@
 {
   "title": "NFL Draft League 2026",
-  "updated": "December 2, 2026 at 4:39 PM",
-  "currentWeek": "week_12",
+  "updated": "December 10, 2026 at 3:10 PM",
+  "currentWeek": "week_13",
   "playerOfWeek": {
-    "week": "week_12",
+    "week": "week_13",
     "players": [
-      "ryan"
+      "christian"
     ],
-    "points": 5
+    "points": 6
   },
   "standings": [
     {
       "Team": "San Francisco 49ers",
       "Division": "NFC West",
-      "W": 10,
+      "W": 11,
       "L": 1,
       "T": 0,
-      "PCT": 0.9090909090909091,
-      "PF": 336,
-      "PA": 223,
-      "STRK": "4W"
+      "PCT": 0.9166666666666666,
+      "PF": 369,
+      "PA": 246,
+      "STRK": "5W"
     },
     {
       "Team": "Buffalo Bills",
       "Division": "AFC East",
       "W": 10,
-      "L": 1,
+      "L": 2,
       "T": 0,
-      "PCT": 0.9090909090909091,
-      "PF": 326,
-      "PA": 218,
-      "STRK": "7W"
+      "PCT": 0.8333333333333334,
+      "PF": 350,
+      "PA": 244,
+      "STRK": "1L"
     },
     {
       "Team": "Chicago Bears",
       "Division": "NFC North",
-      "W": 9,
+      "W": 10,
       "L": 2,
       "T": 0,
-      "PCT": 0.8181818181818182,
-      "PF": 301,
-      "PA": 232,
-      "STRK": "6W"
+      "PCT": 0.8333333333333334,
+      "PF": 328,
+      "PA": 241,
+      "STRK": "7W"
+    },
+    {
+      "Team": "Detroit Lions",
+      "Division": "NFC North",
+      "W": 9,
+      "L": 3,
+      "T": 0,
+      "PCT": 0.75,
+      "PF": 343,
+      "PA": 271,
+      "STRK": "1W"
+    },
+    {
+      "Team": "Kansas City Chiefs",
+      "Division": "AFC West",
+      "W": 9,
+      "L": 3,
+      "T": 0,
+      "PCT": 0.75,
+      "PF": 298,
+      "PA": 186,
+      "STRK": "1W"
+    },
+    {
+      "Team": "Denver Broncos",
+      "Division": "AFC West",
+      "W": 9,
+      "L": 3,
+      "T": 0,
+      "PCT": 0.75,
+      "PF": 282,
+      "PA": 247,
+      "STRK": "1W"
+    },
+    {
+      "Team": "Minnesota Vikings",
+      "Division": "NFC North",
+      "W": 9,
+      "L": 3,
+      "T": 0,
+      "PCT": 0.75,
+      "PF": 244,
+      "PA": 192,
+      "STRK": "2W"
     },
     {
       "Team": "Jacksonville Jaguars",
       "Division": "AFC South",
       "W": 8,
-      "L": 3,
+      "L": 4,
       "T": 0,
-      "PCT": 0.7272727272727273,
-      "PF": 324,
-      "PA": 187,
-      "STRK": "1W"
-    },
-    {
-      "Team": "Detroit Lions",
-      "Division": "NFC North",
-      "W": 8,
-      "L": 3,
-      "T": 0,
-      "PCT": 0.7272727272727273,
-      "PF": 323,
-      "PA": 259,
+      "PCT": 0.6666666666666666,
+      "PF": 333,
+      "PA": 214,
       "STRK": "1L"
     },
     {
       "Team": "Cincinnati Bengals",
       "Division": "AFC North",
       "W": 8,
-      "L": 3,
+      "L": 4,
       "T": 0,
-      "PCT": 0.7272727272727273,
-      "PF": 317,
-      "PA": 224,
-      "STRK": "1W"
-    },
-    {
-      "Team": "Kansas City Chiefs",
-      "Division": "AFC West",
-      "W": 8,
-      "L": 3,
-      "T": 0,
-      "PCT": 0.7272727272727273,
-      "PF": 281,
-      "PA": 176,
+      "PCT": 0.6666666666666666,
+      "PF": 327,
+      "PA": 251,
       "STRK": "1L"
     },
     {
-      "Team": "Denver Broncos",
-      "Division": "AFC West",
+      "Team": "Pittsburgh Steelers",
+      "Division": "AFC North",
       "W": 8,
-      "L": 3,
+      "L": 4,
       "T": 0,
-      "PCT": 0.7272727272727273,
-      "PF": 241,
-      "PA": 237,
-      "STRK": "1L"
-    },
-    {
-      "Team": "Minnesota Vikings",
-      "Division": "NFC North",
-      "W": 8,
-      "L": 3,
-      "T": 0,
-      "PCT": 0.7272727272727273,
-      "PF": 214,
-      "PA": 175,
-      "STRK": "1W"
+      "PCT": 0.6666666666666666,
+      "PF": 254,
+      "PA": 216,
+      "STRK": "2W"
     },
     {
       "Team": "New York Giants",
       "Division": "NFC East",
       "W": 7,
-      "L": 3,
+      "L": 4,
       "T": 1,
-      "PCT": 0.6818181818181818,
-      "PF": 260,
-      "PA": 244,
-      "STRK": "2W"
+      "PCT": 0.625,
+      "PF": 283,
+      "PA": 277,
+      "STRK": "1L"
     },
     {
       "Team": "Los Angeles Rams",
       "Division": "NFC West",
       "W": 7,
-      "L": 4,
+      "L": 5,
       "T": 0,
-      "PCT": 0.6363636363636364,
-      "PF": 274,
-      "PA": 200,
-      "STRK": "5W"
+      "PCT": 0.5833333333333334,
+      "PF": 284,
+      "PA": 217,
+      "STRK": "1L"
     },
     {
-      "Team": "Pittsburgh Steelers",
+      "Team": "New England Patriots",
+      "Division": "AFC East",
+      "W": 7,
+      "L": 5,
+      "T": 0,
+      "PCT": 0.5833333333333334,
+      "PF": 282,
+      "PA": 276,
+      "STRK": "2W"
+    },
+    {
+      "Team": "Seattle Seahawks",
+      "Division": "NFC West",
+      "W": 7,
+      "L": 5,
+      "T": 0,
+      "PCT": 0.5833333333333334,
+      "PF": 276,
+      "PA": 205,
+      "STRK": "1W"
+    },
+    {
+      "Team": "Green Bay Packers",
+      "Division": "NFC North",
+      "W": 7,
+      "L": 5,
+      "T": 0,
+      "PCT": 0.5833333333333334,
+      "PF": 272,
+      "PA": 267,
+      "STRK": "1W"
+    },
+    {
+      "Team": "Cleveland Browns",
       "Division": "AFC North",
       "W": 7,
-      "L": 4,
+      "L": 5,
       "T": 0,
-      "PCT": 0.6363636363636364,
-      "PF": 241,
-      "PA": 206,
+      "PCT": 0.5833333333333334,
+      "PF": 228,
+      "PA": 246,
       "STRK": "1W"
     },
     {
       "Team": "Carolina Panthers",
       "Division": "NFC South",
       "W": 6,
-      "L": 5,
+      "L": 6,
       "T": 0,
-      "PCT": 0.5454545454545454,
-      "PF": 292,
-      "PA": 289,
-      "STRK": "3W"
-    },
-    {
-      "Team": "New England Patriots",
-      "Division": "AFC East",
-      "W": 6,
-      "L": 5,
-      "T": 0,
-      "PCT": 0.5454545454545454,
-      "PF": 256,
-      "PA": 252,
-      "STRK": "1W"
-    },
-    {
-      "Team": "Seattle Seahawks",
-      "Division": "NFC West",
-      "W": 6,
-      "L": 5,
-      "T": 0,
-      "PCT": 0.5454545454545454,
-      "PF": 240,
-      "PA": 195,
-      "STRK": "1L"
-    },
-    {
-      "Team": "Green Bay Packers",
-      "Division": "NFC North",
-      "W": 6,
-      "L": 5,
-      "T": 0,
-      "PCT": 0.5454545454545454,
-      "PF": 239,
-      "PA": 247,
-      "STRK": "2L"
-    },
-    {
-      "Team": "Cleveland Browns",
-      "Division": "AFC North",
-      "W": 6,
-      "L": 5,
-      "T": 0,
-      "PCT": 0.5454545454545454,
-      "PF": 201,
-      "PA": 236,
+      "PCT": 0.5,
+      "PF": 309,
+      "PA": 319,
       "STRK": "1L"
     },
     {
       "Team": "Washington Commanders",
       "Division": "NFC East",
       "W": 5,
-      "L": 5,
+      "L": 6,
       "T": 1,
-      "PCT": 0.5,
-      "PF": 245,
-      "PA": 260,
-      "STRK": "3W"
+      "PCT": 0.4583333333333333,
+      "PF": 265,
+      "PA": 287,
+      "STRK": "1L"
     },
     {
       "Team": "Houston Texans",
       "Division": "AFC South",
       "W": 5,
-      "L": 6,
-      "T": 0,
-      "PCT": 0.4545454545454545,
-      "PF": 285,
-      "PA": 245,
-      "STRK": "2W"
-    },
-    {
-      "Team": "Dallas Cowboys",
-      "Division": "NFC East",
-      "W": 5,
       "L": 7,
       "T": 0,
       "PCT": 0.4166666666666667,
-      "PF": 375,
-      "PA": 351,
+      "PF": 295,
+      "PA": 258,
       "STRK": "1L"
     },
     {
@@ -242,15 +231,15 @@
       "STRK": "1W"
     },
     {
-      "Team": "Philadelphia Eagles",
+      "Team": "Dallas Cowboys",
       "Division": "NFC East",
-      "W": 4,
-      "L": 7,
+      "W": 5,
+      "L": 8,
       "T": 0,
-      "PCT": 0.3636363636363636,
-      "PF": 206,
-      "PA": 275,
-      "STRK": "2W"
+      "PCT": 0.3846153846153846,
+      "PF": 385,
+      "PA": 387,
+      "STRK": "2L"
     },
     {
       "Team": "Baltimore Ravens",
@@ -264,6 +253,17 @@
       "STRK": "7L"
     },
     {
+      "Team": "Tampa Bay Buccaneers",
+      "Division": "NFC South",
+      "W": 4,
+      "L": 8,
+      "T": 0,
+      "PCT": 0.3333333333333333,
+      "PF": 263,
+      "PA": 259,
+      "STRK": "1W"
+    },
+    {
       "Team": "New York Jets",
       "Division": "AFC East",
       "W": 4,
@@ -275,36 +275,36 @@
       "STRK": "2W"
     },
     {
-      "Team": "Tampa Bay Buccaneers",
-      "Division": "NFC South",
-      "W": 3,
+      "Team": "Philadelphia Eagles",
+      "Division": "NFC East",
+      "W": 4,
       "L": 8,
       "T": 0,
-      "PCT": 0.2727272727272727,
-      "PF": 243,
-      "PA": 247,
-      "STRK": "3L"
+      "PCT": 0.3333333333333333,
+      "PF": 244,
+      "PA": 314,
+      "STRK": "1L"
+    },
+    {
+      "Team": "Arizona Cardinals",
+      "Division": "NFC West",
+      "W": 4,
+      "L": 9,
+      "T": 0,
+      "PCT": 0.3076923076923077,
+      "PF": 247,
+      "PA": 388,
+      "STRK": "1W"
     },
     {
       "Team": "New Orleans Saints",
       "Division": "NFC South",
       "W": 3,
-      "L": 8,
+      "L": 9,
       "T": 0,
-      "PCT": 0.2727272727272727,
-      "PF": 224,
-      "PA": 276,
-      "STRK": "3L"
-    },
-    {
-      "Team": "Atlanta Falcons",
-      "Division": "NFC South",
-      "W": 3,
-      "L": 8,
-      "T": 0,
-      "PCT": 0.2727272727272727,
-      "PF": 215,
-      "PA": 286,
+      "PCT": 0.25,
+      "PF": 244,
+      "PA": 309,
       "STRK": "4L"
     },
     {
@@ -319,48 +319,48 @@
       "STRK": "2L"
     },
     {
-      "Team": "Arizona Cardinals",
-      "Division": "NFC West",
+      "Team": "Atlanta Falcons",
+      "Division": "NFC South",
       "W": 3,
       "L": 9,
       "T": 0,
       "PCT": 0.25,
-      "PF": 208,
-      "PA": 350,
-      "STRK": "4L"
+      "PF": 227,
+      "PA": 306,
+      "STRK": "5L"
     },
     {
       "Team": "Tennessee Titans",
       "Division": "AFC South",
-      "W": 1,
+      "W": 2,
       "L": 10,
       "T": 0,
-      "PCT": 0.09090909090909091,
-      "PF": 217,
-      "PA": 327,
-      "STRK": "5L"
+      "PCT": 0.1666666666666667,
+      "PF": 244,
+      "PA": 347,
+      "STRK": "1W"
     },
     {
       "Team": "Los Angeles Chargers",
       "Division": "AFC West",
       "W": 1,
-      "L": 10,
+      "L": 11,
       "T": 0,
-      "PCT": 0.09090909090909091,
-      "PF": 178,
-      "PA": 301,
-      "STRK": "2L"
+      "PCT": 0.08333333333333333,
+      "PF": 190,
+      "PA": 321,
+      "STRK": "3L"
     },
     {
       "Team": "Miami Dolphins",
       "Division": "AFC East",
       "W": 1,
-      "L": 10,
+      "L": 11,
       "T": 0,
-      "PCT": 0.09090909090909091,
-      "PF": 169,
-      "PA": 273,
-      "STRK": "5L"
+      "PCT": 0.08333333333333333,
+      "PF": 179,
+      "PA": 314,
+      "STRK": "6L"
     }
   ],
   "draft": [
@@ -619,6 +619,54 @@
   ],
   "pickScores": [
     {
+      "Player": "christian",
+      "Round": 1,
+      "Pick": 6,
+      "Team": "Atlanta Falcons",
+      "Selection": "Losses",
+      "Points": 9
+    },
+    {
+      "Player": "christian",
+      "Round": 2,
+      "Pick": 7,
+      "Team": "Seattle Seahawks",
+      "Selection": "Wins",
+      "Points": 7
+    },
+    {
+      "Player": "christian",
+      "Round": 3,
+      "Pick": 18,
+      "Team": "New England Patriots",
+      "Selection": "Wins",
+      "Points": 7
+    },
+    {
+      "Player": "christian",
+      "Round": 4,
+      "Pick": 19,
+      "Team": "New Orleans Saints",
+      "Selection": "Losses",
+      "Points": 9
+    },
+    {
+      "Player": "christian",
+      "Round": 5,
+      "Pick": 30,
+      "Team": "Minnesota Vikings",
+      "Selection": "Wins",
+      "Points": 9
+    },
+    {
+      "Player": "christian",
+      "Round": 6,
+      "Pick": 31,
+      "Team": "Denver Broncos",
+      "Selection": "Wins",
+      "Points": 9
+    },
+    {
       "Player": "trace",
       "Round": 1,
       "Pick": 5,
@@ -640,7 +688,7 @@
       "Pick": 17,
       "Team": "Carolina Panthers",
       "Selection": "Losses",
-      "Points": 5
+      "Points": 6
     },
     {
       "Player": "trace",
@@ -656,7 +704,7 @@
       "Pick": 29,
       "Team": "Dallas Cowboys",
       "Selection": "Losses",
-      "Points": 7
+      "Points": 8
     },
     {
       "Player": "trace",
@@ -664,55 +712,7 @@
       "Pick": 32,
       "Team": "Denver Broncos",
       "Selection": "Wins",
-      "Points": 8
-    },
-    {
-      "Player": "christian",
-      "Round": 1,
-      "Pick": 6,
-      "Team": "Atlanta Falcons",
-      "Selection": "Losses",
-      "Points": 8
-    },
-    {
-      "Player": "christian",
-      "Round": 2,
-      "Pick": 7,
-      "Team": "Seattle Seahawks",
-      "Selection": "Wins",
-      "Points": 6
-    },
-    {
-      "Player": "christian",
-      "Round": 3,
-      "Pick": 18,
-      "Team": "New England Patriots",
-      "Selection": "Wins",
-      "Points": 6
-    },
-    {
-      "Player": "christian",
-      "Round": 4,
-      "Pick": 19,
-      "Team": "New Orleans Saints",
-      "Selection": "Losses",
-      "Points": 8
-    },
-    {
-      "Player": "christian",
-      "Round": 5,
-      "Pick": 30,
-      "Team": "Minnesota Vikings",
-      "Selection": "Wins",
-      "Points": 8
-    },
-    {
-      "Player": "christian",
-      "Round": 6,
-      "Pick": 31,
-      "Team": "Denver Broncos",
-      "Selection": "Wins",
-      "Points": 8
+      "Points": 9
     },
     {
       "Player": "alexander",
@@ -744,7 +744,7 @@
       "Pick": 24,
       "Team": "Green Bay Packers",
       "Selection": "Wins",
-      "Points": 6
+      "Points": 7
     },
     {
       "Player": "alexander",
@@ -760,7 +760,7 @@
       "Pick": 36,
       "Team": "Denver Broncos",
       "Selection": "Wins",
-      "Points": 8
+      "Points": 9
     },
     {
       "Player": "ryan",
@@ -768,7 +768,7 @@
       "Pick": 3,
       "Team": "Miami Dolphins",
       "Selection": "Losses",
-      "Points": 10
+      "Points": 11
     },
     {
       "Player": "ryan",
@@ -800,7 +800,7 @@
       "Pick": 27,
       "Team": "Washington Commanders",
       "Selection": "Losses",
-      "Points": 5
+      "Points": 6
     },
     {
       "Player": "ryan",
@@ -824,7 +824,7 @@
       "Pick": 11,
       "Team": "Kansas City Chiefs",
       "Selection": "Wins",
-      "Points": 8
+      "Points": 9
     },
     {
       "Player": "billy",
@@ -832,7 +832,7 @@
       "Pick": 14,
       "Team": "San Francisco 49ers",
       "Selection": "Wins",
-      "Points": 10
+      "Points": 11
     },
     {
       "Player": "billy",
@@ -840,7 +840,7 @@
       "Pick": 23,
       "Team": "Chicago Bears",
       "Selection": "Wins",
-      "Points": 9
+      "Points": 10
     },
     {
       "Player": "billy",
@@ -856,7 +856,7 @@
       "Pick": 35,
       "Team": "Tampa Bay Buccaneers",
       "Selection": "Wins",
-      "Points": 3
+      "Points": 4
     },
     {
       "Player": "stup",
@@ -872,7 +872,7 @@
       "Pick": 9,
       "Team": "Detroit Lions",
       "Selection": "Wins",
-      "Points": 8
+      "Points": 9
     },
     {
       "Player": "stup",
@@ -904,86 +904,86 @@
       "Pick": 33,
       "Team": "Tampa Bay Buccaneers",
       "Selection": "Wins",
-      "Points": 3
+      "Points": 4
     }
   ],
   "playerScores": [
     {
-      "Player": "trace",
-      "Points": 47,
-      "Correct": 47,
-      "Graded": 69,
-      "Accuracy": 0.6811594202898551,
+      "Player": "christian",
+      "Points": 50,
+      "Correct": 50,
+      "Graded": 72,
+      "Accuracy": 0.6944444444444444,
       "PointsBack": 0,
       "WeeksWon": 4,
-      "StartingMax": 97,
-      "MaxPossible": 79,
-      "PointsRemaining": 32,
+      "StartingMax": 96,
+      "MaxPossible": 77,
+      "PointsRemaining": 27,
       "Status": "In contention"
     },
     {
-      "Player": "christian",
-      "Points": 44,
-      "Correct": 44,
-      "Graded": 66,
-      "Accuracy": 0.6666666666666666,
-      "PointsBack": 3,
-      "WeeksWon": 3,
-      "StartingMax": 96,
-      "MaxPossible": 77,
-      "PointsRemaining": 33,
+      "Player": "trace",
+      "Points": 50,
+      "Correct": 50,
+      "Graded": 73,
+      "Accuracy": 0.684931506849315,
+      "PointsBack": 0,
+      "WeeksWon": 4,
+      "StartingMax": 97,
+      "MaxPossible": 78,
+      "PointsRemaining": 28,
       "Status": "In contention"
     },
     {
       "Player": "alexander",
-      "Points": 44,
-      "Correct": 44,
-      "Graded": 68,
-      "Accuracy": 0.6470588235294118,
-      "PointsBack": 3,
+      "Points": 46,
+      "Correct": 46,
+      "Graded": 73,
+      "Accuracy": 0.6301369863013698,
+      "PointsBack": 4,
       "WeeksWon": 4,
       "StartingMax": 98,
-      "MaxPossible": 77,
-      "PointsRemaining": 33,
+      "MaxPossible": 74,
+      "PointsRemaining": 28,
       "Status": "In contention"
     },
     {
       "Player": "ryan",
-      "Points": 40,
-      "Correct": 40,
-      "Graded": 66,
-      "Accuracy": 0.6060606060606061,
-      "PointsBack": 7,
+      "Points": 42,
+      "Correct": 42,
+      "Graded": 72,
+      "Accuracy": 0.5833333333333334,
+      "PointsBack": 8,
       "WeeksWon": 3,
       "StartingMax": 101,
-      "MaxPossible": 75,
-      "PointsRemaining": 35,
-      "Status": "In contention"
-    },
-    {
-      "Player": "billy",
-      "Points": 35,
-      "Correct": 35,
-      "Graded": 67,
-      "Accuracy": 0.5223880597014925,
-      "PointsBack": 12,
-      "WeeksWon": 0,
-      "StartingMax": 94,
-      "MaxPossible": 65,
+      "MaxPossible": 72,
       "PointsRemaining": 30,
       "Status": "In contention"
     },
     {
+      "Player": "billy",
+      "Points": 39,
+      "Correct": 39,
+      "Graded": 72,
+      "Accuracy": 0.5416666666666666,
+      "PointsBack": 11,
+      "WeeksWon": 0,
+      "StartingMax": 94,
+      "MaxPossible": 65,
+      "PointsRemaining": 26,
+      "Status": "In contention"
+    },
+    {
       "Player": "stup",
-      "Points": 33,
-      "Correct": 33,
-      "Graded": 66,
-      "Accuracy": 0.5,
-      "PointsBack": 14,
+      "Points": 35,
+      "Correct": 35,
+      "Graded": 72,
+      "Accuracy": 0.4861111111111111,
+      "PointsBack": 15,
       "WeeksWon": 1,
       "StartingMax": 97,
-      "MaxPossible": 68,
-      "PointsRemaining": 35,
+      "MaxPossible": 64,
+      "PointsRemaining": 29,
       "Status": "In contention"
     }
   ],
@@ -1085,6 +1085,14 @@
       "stup": 3,
       "trace": 3,
       "christian": 4
+    },
+    "week_13": {
+      "alexander": 2,
+      "billy": 4,
+      "ryan": 2,
+      "stup": 2,
+      "trace": 3,
+      "christian": 6
     }
   },
   "weeklyRecords": {
@@ -1579,6 +1587,47 @@
           "WonWeek": false
         }
       ]
+    },
+    "week_13": {
+      "Complete": true,
+      "Records": [
+        {
+          "Player": "christian",
+          "Correct": 6,
+          "Incorrect": 0,
+          "WonWeek": true
+        },
+        {
+          "Player": "billy",
+          "Correct": 4,
+          "Incorrect": 1,
+          "WonWeek": false
+        },
+        {
+          "Player": "trace",
+          "Correct": 3,
+          "Incorrect": 1,
+          "WonWeek": false
+        },
+        {
+          "Player": "alexander",
+          "Correct": 2,
+          "Incorrect": 3,
+          "WonWeek": false
+        },
+        {
+          "Player": "ryan",
+          "Correct": 2,
+          "Incorrect": 4,
+          "WonWeek": false
+        },
+        {
+          "Player": "stup",
+          "Correct": 2,
+          "Incorrect": 4,
+          "WonWeek": false
+        }
+      ]
     }
   },
   "weeklyWinsAvailable": true,
@@ -1794,102 +1843,109 @@
   ],
   "weeklyOdds": [
     {
-      "GameTime": "Dec 3, 8:15 PM ET",
-      "Team": "Kansas City Chiefs",
-      "Opponent": "Los Angeles Rams",
-      "WinProbability": 53.3,
-      "OpponentProbability": 46.7
+      "GameTime": "Dec 10, 8:15 PM ET",
+      "Team": "Minnesota Vikings",
+      "Opponent": "New England Patriots",
+      "WinProbability": 66.3,
+      "OpponentProbability": 33.7
     },
     {
-      "GameTime": "Dec 6, 1:00 PM ET",
-      "Team": "Washington Commanders",
-      "Opponent": "Tennessee Titans",
-      "WinProbability": 64.7,
-      "OpponentProbability": 35.3
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Tampa Bay Buccaneers",
+      "Opponent": "Baltimore Ravens",
+      "WinProbability": 39.9,
+      "OpponentProbability": 60.1
     },
     {
-      "GameTime": "Dec 6, 1:00 PM ET",
-      "Team": "Green Bay Packers",
-      "Opponent": "New Orleans Saints",
-      "WinProbability": 69.8,
-      "OpponentProbability": 30.2
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Houston Texans",
+      "Opponent": "Washington Commanders",
+      "WinProbability": 59.9,
+      "OpponentProbability": 40.1
     },
     {
-      "GameTime": "Dec 6, 1:00 PM ET",
-      "Team": "San Francisco 49ers",
-      "Opponent": "New York Giants",
-      "WinProbability": 72.0,
-      "OpponentProbability": 28.0
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Atlanta Falcons",
+      "Opponent": "Cleveland Browns",
+      "WinProbability": 40.8,
+      "OpponentProbability": 59.2
     },
     {
-      "GameTime": "Dec 6, 1:00 PM ET",
-      "Team": "Jacksonville Jaguars",
-      "Opponent": "Chicago Bears",
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Denver Broncos",
+      "Opponent": "New York Jets",
+      "WinProbability": 55.2,
+      "OpponentProbability": 44.8
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Chicago Bears",
+      "Opponent": "Miami Dolphins",
+      "WinProbability": 88.5,
+      "OpponentProbability": 11.5
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Indianapolis Colts",
+      "Opponent": "Philadelphia Eagles",
       "WinProbability": 40.6,
       "OpponentProbability": 59.4
     },
     {
-      "GameTime": "Dec 6, 1:00 PM ET",
-      "Team": "Los Angeles Chargers",
-      "Opponent": "Tampa Bay Buccaneers",
-      "WinProbability": 26.0,
-      "OpponentProbability": 74.0
-    },
-    {
-      "GameTime": "Dec 6, 1:00 PM ET",
-      "Team": "Detroit Lions",
-      "Opponent": "Atlanta Falcons",
-      "WinProbability": 71.2,
-      "OpponentProbability": 28.8
-    },
-    {
-      "GameTime": "Dec 6, 1:00 PM ET",
-      "Team": "Cincinnati Bengals",
-      "Opponent": "Cleveland Browns",
-      "WinProbability": 75.7,
-      "OpponentProbability": 24.3
-    },
-    {
-      "GameTime": "Dec 6, 4:05 PM ET",
-      "Team": "Philadelphia Eagles",
-      "Opponent": "Arizona Cardinals",
-      "WinProbability": 65.0,
-      "OpponentProbability": 35.0
-    },
-    {
-      "GameTime": "Dec 6, 4:05 PM ET",
-      "Team": "Miami Dolphins",
-      "Opponent": "Denver Broncos",
-      "WinProbability": 10.8,
-      "OpponentProbability": 89.2
-    },
-    {
-      "GameTime": "Dec 6, 4:25 PM ET",
-      "Team": "Buffalo Bills",
-      "Opponent": "New England Patriots",
-      "WinProbability": 79.3,
-      "OpponentProbability": 20.7
-    },
-    {
-      "GameTime": "Dec 6, 4:25 PM ET",
-      "Team": "Carolina Panthers",
-      "Opponent": "Minnesota Vikings",
-      "WinProbability": 28.8,
-      "OpponentProbability": 71.2
-    },
-    {
-      "GameTime": "Dec 6, 8:20 PM ET",
-      "Team": "Houston Texans",
-      "Opponent": "Pittsburgh Steelers",
-      "WinProbability": 60.4,
-      "OpponentProbability": 39.6
-    },
-    {
-      "GameTime": "Dec 7, 8:15 PM ET",
-      "Team": "Dallas Cowboys",
-      "Opponent": "Seattle Seahawks",
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "New Orleans Saints",
+      "Opponent": "Carolina Panthers",
       "WinProbability": 30.0,
       "OpponentProbability": 70.0
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Tennessee Titans",
+      "Opponent": "Detroit Lions",
+      "WinProbability": 19.9,
+      "OpponentProbability": 80.1
+    },
+    {
+      "GameTime": "Dec 13, 4:05 PM ET",
+      "Team": "Los Angeles Chargers",
+      "Opponent": "Las Vegas Raiders",
+      "WinProbability": 37.0,
+      "OpponentProbability": 63.0
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Kansas City Chiefs",
+      "Opponent": "Cincinnati Bengals",
+      "WinProbability": 57.6,
+      "OpponentProbability": 42.4
+    },
+    {
+      "GameTime": "Dec 13, 4:25 PM ET",
+      "Team": "New York Giants",
+      "Opponent": "Seattle Seahawks",
+      "WinProbability": 27.9,
+      "OpponentProbability": 72.1
+    },
+    {
+      "GameTime": "Dec 13, 4:25 PM ET",
+      "Team": "Los Angeles Rams",
+      "Opponent": "San Francisco 49ers",
+      "WinProbability": 29.5,
+      "OpponentProbability": 70.5
+    },
+    {
+      "GameTime": "Dec 13, 8:20 PM ET",
+      "Team": "Buffalo Bills",
+      "Opponent": "Green Bay Packers",
+      "WinProbability": 59.5,
+      "OpponentProbability": 40.5
+    },
+    {
+      "GameTime": "Dec 14, 8:15 PM ET",
+      "Team": "Pittsburgh Steelers",
+      "Opponent": "Jacksonville Jaguars",
+      "WinProbability": 27.6,
+      "OpponentProbability": 72.4
     }
   ],
   "oddsArchive": [
@@ -3922,6 +3978,216 @@
       "Opponent": "Dallas Cowboys",
       "WinProbability": 70.0,
       "LoseProbability": 30.0
+    },
+    {
+      "GameTime": "Dec 10, 8:15 PM ET",
+      "Team": "Minnesota Vikings",
+      "Opponent": "New England Patriots",
+      "WinProbability": 66.3,
+      "LoseProbability": 33.7
+    },
+    {
+      "GameTime": "Dec 10, 8:15 PM ET",
+      "Team": "New England Patriots",
+      "Opponent": "Minnesota Vikings",
+      "WinProbability": 33.7,
+      "LoseProbability": 66.3
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Tampa Bay Buccaneers",
+      "Opponent": "Baltimore Ravens",
+      "WinProbability": 39.9,
+      "LoseProbability": 60.1
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Baltimore Ravens",
+      "Opponent": "Tampa Bay Buccaneers",
+      "WinProbability": 60.1,
+      "LoseProbability": 39.9
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Houston Texans",
+      "Opponent": "Washington Commanders",
+      "WinProbability": 59.9,
+      "LoseProbability": 40.1
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Washington Commanders",
+      "Opponent": "Houston Texans",
+      "WinProbability": 40.1,
+      "LoseProbability": 59.9
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Atlanta Falcons",
+      "Opponent": "Cleveland Browns",
+      "WinProbability": 40.8,
+      "LoseProbability": 59.2
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Cleveland Browns",
+      "Opponent": "Atlanta Falcons",
+      "WinProbability": 59.2,
+      "LoseProbability": 40.8
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Denver Broncos",
+      "Opponent": "New York Jets",
+      "WinProbability": 55.2,
+      "LoseProbability": 44.8
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "New York Jets",
+      "Opponent": "Denver Broncos",
+      "WinProbability": 44.8,
+      "LoseProbability": 55.2
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Chicago Bears",
+      "Opponent": "Miami Dolphins",
+      "WinProbability": 88.5,
+      "LoseProbability": 11.5
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Miami Dolphins",
+      "Opponent": "Chicago Bears",
+      "WinProbability": 11.5,
+      "LoseProbability": 88.5
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Indianapolis Colts",
+      "Opponent": "Philadelphia Eagles",
+      "WinProbability": 40.6,
+      "LoseProbability": 59.4
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Philadelphia Eagles",
+      "Opponent": "Indianapolis Colts",
+      "WinProbability": 59.4,
+      "LoseProbability": 40.6
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "New Orleans Saints",
+      "Opponent": "Carolina Panthers",
+      "WinProbability": 30.0,
+      "LoseProbability": 70.0
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Carolina Panthers",
+      "Opponent": "New Orleans Saints",
+      "WinProbability": 70.0,
+      "LoseProbability": 30.0
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Tennessee Titans",
+      "Opponent": "Detroit Lions",
+      "WinProbability": 19.9,
+      "LoseProbability": 80.1
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Detroit Lions",
+      "Opponent": "Tennessee Titans",
+      "WinProbability": 80.1,
+      "LoseProbability": 19.9
+    },
+    {
+      "GameTime": "Dec 13, 4:05 PM ET",
+      "Team": "Los Angeles Chargers",
+      "Opponent": "Las Vegas Raiders",
+      "WinProbability": 37.0,
+      "LoseProbability": 63.0
+    },
+    {
+      "GameTime": "Dec 13, 4:05 PM ET",
+      "Team": "Las Vegas Raiders",
+      "Opponent": "Los Angeles Chargers",
+      "WinProbability": 63.0,
+      "LoseProbability": 37.0
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Kansas City Chiefs",
+      "Opponent": "Cincinnati Bengals",
+      "WinProbability": 57.6,
+      "LoseProbability": 42.4
+    },
+    {
+      "GameTime": "Dec 13, 1:00 PM ET",
+      "Team": "Cincinnati Bengals",
+      "Opponent": "Kansas City Chiefs",
+      "WinProbability": 42.4,
+      "LoseProbability": 57.6
+    },
+    {
+      "GameTime": "Dec 13, 4:25 PM ET",
+      "Team": "New York Giants",
+      "Opponent": "Seattle Seahawks",
+      "WinProbability": 27.9,
+      "LoseProbability": 72.1
+    },
+    {
+      "GameTime": "Dec 13, 4:25 PM ET",
+      "Team": "Seattle Seahawks",
+      "Opponent": "New York Giants",
+      "WinProbability": 72.1,
+      "LoseProbability": 27.9
+    },
+    {
+      "GameTime": "Dec 13, 4:25 PM ET",
+      "Team": "Los Angeles Rams",
+      "Opponent": "San Francisco 49ers",
+      "WinProbability": 29.5,
+      "LoseProbability": 70.5
+    },
+    {
+      "GameTime": "Dec 13, 4:25 PM ET",
+      "Team": "San Francisco 49ers",
+      "Opponent": "Los Angeles Rams",
+      "WinProbability": 70.5,
+      "LoseProbability": 29.5
+    },
+    {
+      "GameTime": "Dec 13, 8:20 PM ET",
+      "Team": "Buffalo Bills",
+      "Opponent": "Green Bay Packers",
+      "WinProbability": 59.5,
+      "LoseProbability": 40.5
+    },
+    {
+      "GameTime": "Dec 13, 8:20 PM ET",
+      "Team": "Green Bay Packers",
+      "Opponent": "Buffalo Bills",
+      "WinProbability": 40.5,
+      "LoseProbability": 59.5
+    },
+    {
+      "GameTime": "Dec 14, 8:15 PM ET",
+      "Team": "Pittsburgh Steelers",
+      "Opponent": "Jacksonville Jaguars",
+      "WinProbability": 27.6,
+      "LoseProbability": 72.4
+    },
+    {
+      "GameTime": "Dec 14, 8:15 PM ET",
+      "Team": "Jacksonville Jaguars",
+      "Opponent": "Pittsburgh Steelers",
+      "WinProbability": 72.4,
+      "LoseProbability": 27.6
     }
   ],
   "oddsPerformance": [
@@ -6544,6 +6810,286 @@
       "Actual": "Loss",
       "Assessment": "Fell short",
       "Week": "week_12"
+    },
+    {
+      "GameTime": "Dec 3, 8:15 PM ET",
+      "Team": "Kansas City Chiefs",
+      "Opponent": "Los Angeles Rams",
+      "WinProbability": 53.3,
+      "LoseProbability": 46.7,
+      "Actual": "Win",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 3, 8:15 PM ET",
+      "Team": "Los Angeles Rams",
+      "Opponent": "Kansas City Chiefs",
+      "WinProbability": 46.7,
+      "LoseProbability": 53.3,
+      "Actual": "Loss",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Washington Commanders",
+      "Opponent": "Tennessee Titans",
+      "WinProbability": 64.7,
+      "LoseProbability": 35.3,
+      "Actual": "Loss",
+      "Assessment": "Fell short",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Tennessee Titans",
+      "Opponent": "Washington Commanders",
+      "WinProbability": 35.3,
+      "LoseProbability": 64.7,
+      "Actual": "Win",
+      "Assessment": "Beat the odds",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Green Bay Packers",
+      "Opponent": "New Orleans Saints",
+      "WinProbability": 69.8,
+      "LoseProbability": 30.2,
+      "Actual": "Win",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "New Orleans Saints",
+      "Opponent": "Green Bay Packers",
+      "WinProbability": 30.2,
+      "LoseProbability": 69.8,
+      "Actual": "Loss",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "San Francisco 49ers",
+      "Opponent": "New York Giants",
+      "WinProbability": 72.0,
+      "LoseProbability": 28.0,
+      "Actual": "Win",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "New York Giants",
+      "Opponent": "San Francisco 49ers",
+      "WinProbability": 28.0,
+      "LoseProbability": 72.0,
+      "Actual": "Loss",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Jacksonville Jaguars",
+      "Opponent": "Chicago Bears",
+      "WinProbability": 40.6,
+      "LoseProbability": 59.4,
+      "Actual": "Loss",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Chicago Bears",
+      "Opponent": "Jacksonville Jaguars",
+      "WinProbability": 59.4,
+      "LoseProbability": 40.6,
+      "Actual": "Win",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Los Angeles Chargers",
+      "Opponent": "Tampa Bay Buccaneers",
+      "WinProbability": 26.0,
+      "LoseProbability": 74.0,
+      "Actual": "Loss",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Tampa Bay Buccaneers",
+      "Opponent": "Los Angeles Chargers",
+      "WinProbability": 74.0,
+      "LoseProbability": 26.0,
+      "Actual": "Win",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Detroit Lions",
+      "Opponent": "Atlanta Falcons",
+      "WinProbability": 71.2,
+      "LoseProbability": 28.8,
+      "Actual": "Win",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Atlanta Falcons",
+      "Opponent": "Detroit Lions",
+      "WinProbability": 28.8,
+      "LoseProbability": 71.2,
+      "Actual": "Loss",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Cincinnati Bengals",
+      "Opponent": "Cleveland Browns",
+      "WinProbability": 75.7,
+      "LoseProbability": 24.3,
+      "Actual": "Loss",
+      "Assessment": "Fell short",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 1:00 PM ET",
+      "Team": "Cleveland Browns",
+      "Opponent": "Cincinnati Bengals",
+      "WinProbability": 24.3,
+      "LoseProbability": 75.7,
+      "Actual": "Win",
+      "Assessment": "Beat the odds",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 4:05 PM ET",
+      "Team": "Philadelphia Eagles",
+      "Opponent": "Arizona Cardinals",
+      "WinProbability": 65.0,
+      "LoseProbability": 35.0,
+      "Actual": "Loss",
+      "Assessment": "Fell short",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 4:05 PM ET",
+      "Team": "Arizona Cardinals",
+      "Opponent": "Philadelphia Eagles",
+      "WinProbability": 35.0,
+      "LoseProbability": 65.0,
+      "Actual": "Win",
+      "Assessment": "Beat the odds",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 4:05 PM ET",
+      "Team": "Miami Dolphins",
+      "Opponent": "Denver Broncos",
+      "WinProbability": 10.8,
+      "LoseProbability": 89.2,
+      "Actual": "Loss",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 4:05 PM ET",
+      "Team": "Denver Broncos",
+      "Opponent": "Miami Dolphins",
+      "WinProbability": 89.2,
+      "LoseProbability": 10.8,
+      "Actual": "Win",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 4:25 PM ET",
+      "Team": "Buffalo Bills",
+      "Opponent": "New England Patriots",
+      "WinProbability": 79.3,
+      "LoseProbability": 20.7,
+      "Actual": "Loss",
+      "Assessment": "Fell short",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 4:25 PM ET",
+      "Team": "New England Patriots",
+      "Opponent": "Buffalo Bills",
+      "WinProbability": 20.7,
+      "LoseProbability": 79.3,
+      "Actual": "Win",
+      "Assessment": "Beat the odds",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 4:25 PM ET",
+      "Team": "Carolina Panthers",
+      "Opponent": "Minnesota Vikings",
+      "WinProbability": 28.8,
+      "LoseProbability": 71.2,
+      "Actual": "Loss",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 4:25 PM ET",
+      "Team": "Minnesota Vikings",
+      "Opponent": "Carolina Panthers",
+      "WinProbability": 71.2,
+      "LoseProbability": 28.8,
+      "Actual": "Win",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 8:20 PM ET",
+      "Team": "Houston Texans",
+      "Opponent": "Pittsburgh Steelers",
+      "WinProbability": 60.4,
+      "LoseProbability": 39.6,
+      "Actual": "Loss",
+      "Assessment": "Fell short",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 6, 8:20 PM ET",
+      "Team": "Pittsburgh Steelers",
+      "Opponent": "Houston Texans",
+      "WinProbability": 39.6,
+      "LoseProbability": 60.4,
+      "Actual": "Win",
+      "Assessment": "Beat the odds",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 7, 8:15 PM ET",
+      "Team": "Dallas Cowboys",
+      "Opponent": "Seattle Seahawks",
+      "WinProbability": 30.0,
+      "LoseProbability": 70.0,
+      "Actual": "Loss",
+      "Assessment": "As expected",
+      "Week": "week_13"
+    },
+    {
+      "GameTime": "Dec 7, 8:15 PM ET",
+      "Team": "Seattle Seahawks",
+      "Opponent": "Dallas Cowboys",
+      "WinProbability": 70.0,
+      "LoseProbability": 30.0,
+      "Actual": "Win",
+      "Assessment": "As expected",
+      "Week": "week_13"
     }
   ],
   "binomialOdds": [
@@ -6551,229 +7097,241 @@
       "Player": "alexander",
       "Picks": 5,
       "CorrectPicks": 0,
-      "Probability": 0.4380850655999999
+      "Probability": 8.5361081904
     },
     {
       "Player": "alexander",
       "Picks": 5,
       "CorrectPicks": 1,
-      "Probability": 5.998576967999999
+      "Probability": 28.216267653
     },
     {
       "Player": "alexander",
       "Picks": 5,
       "CorrectPicks": 2,
-      "Probability": 23.999496272
+      "Probability": 35.319043984
     },
     {
       "Player": "alexander",
       "Picks": 5,
       "CorrectPicks": 3,
-      "Probability": 38.84479872
+      "Probability": 21.149480226
     },
     {
       "Player": "alexander",
       "Picks": 5,
       "CorrectPicks": 4,
-      "Probability": 25.42718054400001
+      "Probability": 6.098296031999999
     },
     {
       "Player": "alexander",
       "Picks": 5,
       "CorrectPicks": 5,
-      "Probability": 5.2918624304
+      "Probability": 0.6808039146
     },
     {
       "Player": "billy",
-      "Picks": 5,
-      "CorrectPicks": 0,
-      "Probability": 1.0214238944
-    },
-    {
-      "Player": "billy",
-      "Picks": 5,
-      "CorrectPicks": 1,
-      "Probability": 8.552704608000003
-    },
-    {
-      "Player": "billy",
-      "Picks": 5,
-      "CorrectPicks": 2,
-      "Probability": 26.471718624
-    },
-    {
-      "Player": "billy",
-      "Picks": 5,
-      "CorrectPicks": 3,
-      "Probability": 36.998577536
-    },
-    {
-      "Player": "billy",
-      "Picks": 5,
-      "CorrectPicks": 4,
-      "Probability": 22.56975115199999
-    },
-    {
-      "Player": "billy",
-      "Picks": 5,
-      "CorrectPicks": 5,
-      "Probability": 4.385824185599999
-    },
-    {
-      "Player": "ryan",
       "Picks": 6,
       "CorrectPicks": 0,
-      "Probability": 0.10973307614472
+      "Probability": 0.2173069568754
+    },
+    {
+      "Player": "billy",
+      "Picks": 6,
+      "CorrectPicks": 1,
+      "Probability": 3.0860704081326
+    },
+    {
+      "Player": "billy",
+      "Picks": 6,
+      "CorrectPicks": 2,
+      "Probability": 14.325566187706
+    },
+    {
+      "Player": "billy",
+      "Picks": 6,
+      "CorrectPicks": 3,
+      "Probability": 30.44358063034201
+    },
+    {
+      "Player": "billy",
+      "Picks": 6,
+      "CorrectPicks": 4,
+      "Probability": 32.293952548281
+    },
+    {
+      "Player": "billy",
+      "Picks": 6,
+      "CorrectPicks": 5,
+      "Probability": 16.4448944796726
+    },
+    {
+      "Player": "billy",
+      "Picks": 6,
+      "CorrectPicks": 6,
+      "Probability": 3.1886287889904
+    },
+    {
+      "Player": "ryan",
+      "Picks": 6,
+      "CorrectPicks": 0,
+      "Probability": 0.2410931276006401
     },
     {
       "Player": "ryan",
       "Picks": 6,
       "CorrectPicks": 1,
-      "Probability": 1.94548158659088
+      "Probability": 3.295577438660161
     },
     {
       "Player": "ryan",
       "Picks": 6,
       "CorrectPicks": 2,
-      "Probability": 11.9591448434748
+      "Probability": 14.4530856928896
     },
     {
       "Player": "ryan",
       "Picks": 6,
       "CorrectPicks": 3,
-      "Probability": 32.1991221372976
+      "Probability": 29.78033398982721
     },
     {
       "Player": "ryan",
       "Picks": 6,
       "CorrectPicks": 4,
-      "Probability": 37.4206525191788
+      "Probability": 31.7512125725696
     },
     {
       "Player": "ryan",
       "Picks": 6,
       "CorrectPicks": 5,
-      "Probability": 15.03894278602768
+      "Probability": 16.91978415491616
     },
     {
       "Player": "ryan",
       "Picks": 6,
       "CorrectPicks": 6,
-      "Probability": 1.32692305128552
+      "Probability": 3.558913023536639
     },
     {
       "Player": "stup",
       "Picks": 6,
       "CorrectPicks": 0,
-      "Probability": 0.169491891419136
+      "Probability": 0.2162777246270208
     },
     {
       "Player": "stup",
       "Picks": 6,
       "CorrectPicks": 1,
-      "Probability": 2.062311087158784
+      "Probability": 2.620929321202674
     },
     {
       "Player": "stup",
       "Picks": 6,
       "CorrectPicks": 2,
-      "Probability": 10.08592326491904
+      "Probability": 12.30009065338131
     },
     {
       "Player": "stup",
       "Picks": 6,
       "CorrectPicks": 3,
-      "Probability": 25.22929344035328
+      "Probability": 28.34747038190758
     },
     {
       "Player": "stup",
       "Picks": 6,
       "CorrectPicks": 4,
-      "Probability": 33.79449084655104
+      "Probability": 33.43388585255731
     },
     {
       "Player": "stup",
       "Picks": 6,
       "CorrectPicks": 5,
-      "Probability": 22.75093814185318
+      "Probability": 18.98714158186187
     },
     {
       "Player": "stup",
       "Picks": 6,
       "CorrectPicks": 6,
-      "Probability": 5.907551327745536
+      "Probability": 4.094204484462221
     },
     {
       "Player": "trace",
-      "Picks": 4,
+      "Picks": 5,
       "CorrectPicks": 0,
-      "Probability": 0.3293913599999999
+      "Probability": 1.13509752832
     },
     {
       "Player": "trace",
-      "Picks": 4,
+      "Picks": 5,
       "CorrectPicks": 1,
-      "Probability": 4.907165759999998
+      "Probability": 9.513294336
     },
     {
       "Player": "trace",
-      "Picks": 4,
+      "Picks": 5,
       "CorrectPicks": 2,
-      "Probability": 22.86135456
+      "Probability": 27.6280417728
     },
     {
       "Player": "trace",
-      "Picks": 4,
+      "Picks": 5,
       "CorrectPicks": 3,
-      "Probability": 43.13822816
+      "Probability": 36.11293338239999
     },
     {
       "Player": "trace",
-      "Picks": 4,
+      "Picks": 5,
       "CorrectPicks": 4,
-      "Probability": 28.76386016
+      "Probability": 21.2613429312
+    },
+    {
+      "Player": "trace",
+      "Picks": 5,
+      "CorrectPicks": 5,
+      "Probability": 4.34929004928
     },
     {
       "Player": "christian",
       "Picks": 6,
       "CorrectPicks": 0,
-      "Probability": 0.06435912278015998
+      "Probability": 0.3418275516364801
     },
     {
       "Player": "christian",
       "Picks": 6,
       "CorrectPicks": 1,
-      "Probability": 1.16550055194624
+      "Probability": 3.44437085374272
     },
     {
       "Player": "christian",
       "Picks": 6,
       "CorrectPicks": 2,
-      "Probability": 7.615427809766401
+      "Probability": 13.9564033915392
     },
     {
       "Player": "christian",
       "Picks": 6,
       "CorrectPicks": 3,
-      "Probability": 23.7754223858688
+      "Probability": 28.9151889636864
     },
     {
       "Player": "christian",
       "Picks": 6,
       "CorrectPicks": 4,
-      "Probability": 37.0925736226304
+      "Probability": 31.99879094773121
     },
     {
       "Player": "christian",
       "Picks": 6,
       "CorrectPicks": 5,
-      "Probability": 25.71321686165504
+      "Probability": 17.65841806878912
     },
     {
       "Player": "christian",
       "Picks": 6,
       "CorrectPicks": 6,
-      "Probability": 4.57349964535296
+      "Probability": 3.68500022287488
     }
   ],
   "binomialArchive": {
@@ -9124,9 +9682,251 @@
         "CorrectPicks": 6,
         "Probability": 4.57349964535296
       }
+    ],
+    "week_14": [
+      {
+        "Player": "alexander",
+        "Picks": 5,
+        "CorrectPicks": 0,
+        "Probability": 8.5361081904
+      },
+      {
+        "Player": "alexander",
+        "Picks": 5,
+        "CorrectPicks": 1,
+        "Probability": 28.216267653
+      },
+      {
+        "Player": "alexander",
+        "Picks": 5,
+        "CorrectPicks": 2,
+        "Probability": 35.319043984
+      },
+      {
+        "Player": "alexander",
+        "Picks": 5,
+        "CorrectPicks": 3,
+        "Probability": 21.149480226
+      },
+      {
+        "Player": "alexander",
+        "Picks": 5,
+        "CorrectPicks": 4,
+        "Probability": 6.098296031999999
+      },
+      {
+        "Player": "alexander",
+        "Picks": 5,
+        "CorrectPicks": 5,
+        "Probability": 0.6808039146
+      },
+      {
+        "Player": "billy",
+        "Picks": 6,
+        "CorrectPicks": 0,
+        "Probability": 0.2173069568754
+      },
+      {
+        "Player": "billy",
+        "Picks": 6,
+        "CorrectPicks": 1,
+        "Probability": 3.0860704081326
+      },
+      {
+        "Player": "billy",
+        "Picks": 6,
+        "CorrectPicks": 2,
+        "Probability": 14.325566187706
+      },
+      {
+        "Player": "billy",
+        "Picks": 6,
+        "CorrectPicks": 3,
+        "Probability": 30.44358063034201
+      },
+      {
+        "Player": "billy",
+        "Picks": 6,
+        "CorrectPicks": 4,
+        "Probability": 32.293952548281
+      },
+      {
+        "Player": "billy",
+        "Picks": 6,
+        "CorrectPicks": 5,
+        "Probability": 16.4448944796726
+      },
+      {
+        "Player": "billy",
+        "Picks": 6,
+        "CorrectPicks": 6,
+        "Probability": 3.1886287889904
+      },
+      {
+        "Player": "ryan",
+        "Picks": 6,
+        "CorrectPicks": 0,
+        "Probability": 0.2410931276006401
+      },
+      {
+        "Player": "ryan",
+        "Picks": 6,
+        "CorrectPicks": 1,
+        "Probability": 3.295577438660161
+      },
+      {
+        "Player": "ryan",
+        "Picks": 6,
+        "CorrectPicks": 2,
+        "Probability": 14.4530856928896
+      },
+      {
+        "Player": "ryan",
+        "Picks": 6,
+        "CorrectPicks": 3,
+        "Probability": 29.78033398982721
+      },
+      {
+        "Player": "ryan",
+        "Picks": 6,
+        "CorrectPicks": 4,
+        "Probability": 31.7512125725696
+      },
+      {
+        "Player": "ryan",
+        "Picks": 6,
+        "CorrectPicks": 5,
+        "Probability": 16.91978415491616
+      },
+      {
+        "Player": "ryan",
+        "Picks": 6,
+        "CorrectPicks": 6,
+        "Probability": 3.558913023536639
+      },
+      {
+        "Player": "stup",
+        "Picks": 6,
+        "CorrectPicks": 0,
+        "Probability": 0.2162777246270208
+      },
+      {
+        "Player": "stup",
+        "Picks": 6,
+        "CorrectPicks": 1,
+        "Probability": 2.620929321202674
+      },
+      {
+        "Player": "stup",
+        "Picks": 6,
+        "CorrectPicks": 2,
+        "Probability": 12.30009065338131
+      },
+      {
+        "Player": "stup",
+        "Picks": 6,
+        "CorrectPicks": 3,
+        "Probability": 28.34747038190758
+      },
+      {
+        "Player": "stup",
+        "Picks": 6,
+        "CorrectPicks": 4,
+        "Probability": 33.43388585255731
+      },
+      {
+        "Player": "stup",
+        "Picks": 6,
+        "CorrectPicks": 5,
+        "Probability": 18.98714158186187
+      },
+      {
+        "Player": "stup",
+        "Picks": 6,
+        "CorrectPicks": 6,
+        "Probability": 4.094204484462221
+      },
+      {
+        "Player": "trace",
+        "Picks": 5,
+        "CorrectPicks": 0,
+        "Probability": 1.13509752832
+      },
+      {
+        "Player": "trace",
+        "Picks": 5,
+        "CorrectPicks": 1,
+        "Probability": 9.513294336
+      },
+      {
+        "Player": "trace",
+        "Picks": 5,
+        "CorrectPicks": 2,
+        "Probability": 27.6280417728
+      },
+      {
+        "Player": "trace",
+        "Picks": 5,
+        "CorrectPicks": 3,
+        "Probability": 36.11293338239999
+      },
+      {
+        "Player": "trace",
+        "Picks": 5,
+        "CorrectPicks": 4,
+        "Probability": 21.2613429312
+      },
+      {
+        "Player": "trace",
+        "Picks": 5,
+        "CorrectPicks": 5,
+        "Probability": 4.34929004928
+      },
+      {
+        "Player": "christian",
+        "Picks": 6,
+        "CorrectPicks": 0,
+        "Probability": 0.3418275516364801
+      },
+      {
+        "Player": "christian",
+        "Picks": 6,
+        "CorrectPicks": 1,
+        "Probability": 3.44437085374272
+      },
+      {
+        "Player": "christian",
+        "Picks": 6,
+        "CorrectPicks": 2,
+        "Probability": 13.9564033915392
+      },
+      {
+        "Player": "christian",
+        "Picks": 6,
+        "CorrectPicks": 3,
+        "Probability": 28.9151889636864
+      },
+      {
+        "Player": "christian",
+        "Picks": 6,
+        "CorrectPicks": 4,
+        "Probability": 31.99879094773121
+      },
+      {
+        "Player": "christian",
+        "Picks": 6,
+        "CorrectPicks": 5,
+        "Probability": 17.65841806878912
+      },
+      {
+        "Player": "christian",
+        "Picks": 6,
+        "CorrectPicks": 6,
+        "Probability": 3.68500022287488
+      }
     ]
   },
-  "forecastWeek": "week_13",
+  "forecastWeek": "week_14",
   "playerReflections": [
     {
       "Week": "week_4",
@@ -9721,6 +10521,72 @@
       "ActualPoints": 4,
       "ActualProbability": 33.401706804864,
       "Result": "As forecast"
+    },
+    {
+      "Week": "week_13",
+      "Player": "alexander",
+      "Picks": 5,
+      "LikelyPoints": 3,
+      "LikelyProbability": 38.84479872,
+      "ExpectedPoints": 2.99,
+      "ActualPoints": 2,
+      "ActualProbability": 23.999496272,
+      "Result": "Below forecast"
+    },
+    {
+      "Week": "week_13",
+      "Player": "billy",
+      "Picks": 5,
+      "LikelyPoints": 3,
+      "LikelyProbability": 36.998577536,
+      "ExpectedPoints": 2.85,
+      "ActualPoints": 4,
+      "ActualProbability": 22.56975115199999,
+      "Result": "Above forecast"
+    },
+    {
+      "Week": "week_13",
+      "Player": "ryan",
+      "Picks": 6,
+      "LikelyPoints": 4,
+      "LikelyProbability": 37.4206525191788,
+      "ExpectedPoints": 3.55,
+      "ActualPoints": 2,
+      "ActualProbability": 11.9591448434748,
+      "Result": "Below forecast"
+    },
+    {
+      "Week": "week_13",
+      "Player": "stup",
+      "Picks": 6,
+      "LikelyPoints": 4,
+      "LikelyProbability": 33.79449084655104,
+      "ExpectedPoints": 3.82,
+      "ActualPoints": 2,
+      "ActualProbability": 10.08592326491904,
+      "Result": "Below forecast"
+    },
+    {
+      "Week": "week_13",
+      "Player": "trace",
+      "Picks": 4,
+      "LikelyPoints": 3,
+      "LikelyProbability": 43.13822816,
+      "ExpectedPoints": 2.95,
+      "ActualPoints": 3,
+      "ActualProbability": 43.13822816,
+      "Result": "As forecast"
+    },
+    {
+      "Week": "week_13",
+      "Player": "christian",
+      "Picks": 6,
+      "LikelyPoints": 4,
+      "LikelyProbability": 37.0925736226304,
+      "ExpectedPoints": 3.92,
+      "ActualPoints": 6,
+      "ActualProbability": 4.57349964535296,
+      "Result": "Above forecast"
     }
   ]
 }
