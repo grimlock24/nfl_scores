@@ -1,6 +1,6 @@
 {
   "title": "NFL Draft League 2026",
-  "updated": "December 10, 2026 at 3:10 PM",
+  "updated": "December 10, 2026 at 3:48 PM",
   "currentWeek": "week_13",
   "playerOfWeek": {
     "week": "week_13",
@@ -916,6 +916,7 @@
       "Accuracy": 0.6944444444444444,
       "PointsBack": 0,
       "WeeksWon": 4,
+      "PerfectWeeks": 1,
       "StartingMax": 96,
       "MaxPossible": 77,
       "PointsRemaining": 27,
@@ -929,6 +930,7 @@
       "Accuracy": 0.684931506849315,
       "PointsBack": 0,
       "WeeksWon": 4,
+      "PerfectWeeks": 1,
       "StartingMax": 97,
       "MaxPossible": 78,
       "PointsRemaining": 28,
@@ -942,6 +944,7 @@
       "Accuracy": 0.6301369863013698,
       "PointsBack": 4,
       "WeeksWon": 4,
+      "PerfectWeeks": 2,
       "StartingMax": 98,
       "MaxPossible": 74,
       "PointsRemaining": 28,
@@ -955,6 +958,7 @@
       "Accuracy": 0.5833333333333334,
       "PointsBack": 8,
       "WeeksWon": 3,
+      "PerfectWeeks": 1,
       "StartingMax": 101,
       "MaxPossible": 72,
       "PointsRemaining": 30,
@@ -968,6 +972,7 @@
       "Accuracy": 0.5416666666666666,
       "PointsBack": 11,
       "WeeksWon": 0,
+      "PerfectWeeks": 0,
       "StartingMax": 94,
       "MaxPossible": 65,
       "PointsRemaining": 26,
@@ -981,10 +986,11 @@
       "Accuracy": 0.4861111111111111,
       "PointsBack": 15,
       "WeeksWon": 1,
+      "PerfectWeeks": 0,
       "StartingMax": 97,
       "MaxPossible": 64,
       "PointsRemaining": 29,
-      "Status": "In contention"
+      "Status": "Long shot"
     }
   ],
   "possiblePointsAvailable": true,
@@ -1103,37 +1109,43 @@
           "Player": "ryan",
           "Correct": 6,
           "Incorrect": 0,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": true
         },
         {
           "Player": "billy",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "christian",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "trace",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "alexander",
           "Correct": 1,
           "Incorrect": 5,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1144,37 +1156,43 @@
           "Player": "christian",
           "Correct": 5,
           "Incorrect": 1,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "ryan",
           "Correct": 5,
           "Incorrect": 1,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "alexander",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "trace",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "billy",
           "Correct": 2,
           "Incorrect": 4,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 1,
           "Incorrect": 5,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1185,37 +1203,43 @@
           "Player": "trace",
           "Correct": 5,
           "Incorrect": 1,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "billy",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "alexander",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "christian",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "ryan",
           "Correct": 2,
           "Incorrect": 4,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 2,
           "Incorrect": 4,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1226,37 +1250,43 @@
           "Player": "alexander",
           "Correct": 5,
           "Incorrect": 1,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "billy",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "christian",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "ryan",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 2,
           "Incorrect": 4,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "trace",
           "Correct": 2,
           "Incorrect": 4,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1267,37 +1297,43 @@
           "Player": "christian",
           "Correct": 5,
           "Incorrect": 1,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 5,
           "Incorrect": 1,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "alexander",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "trace",
           "Correct": 4,
           "Incorrect": 1,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "billy",
           "Correct": 3,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "ryan",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1308,37 +1344,43 @@
           "Player": "trace",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "alexander",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "billy",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "christian",
           "Correct": 3,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "ryan",
           "Correct": 2,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 1,
           "Incorrect": 4,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1349,37 +1391,43 @@
           "Player": "alexander",
           "Correct": 5,
           "Incorrect": 1,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "trace",
           "Correct": 5,
           "Incorrect": 1,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "christian",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "billy",
           "Correct": 2,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 2,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "ryan",
           "Correct": 1,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1390,37 +1438,43 @@
           "Player": "trace",
           "Correct": 6,
           "Incorrect": 0,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": true
         },
         {
           "Player": "stup",
           "Correct": 4,
           "Incorrect": 1,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "alexander",
           "Correct": 3,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "christian",
           "Correct": 3,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "ryan",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "billy",
           "Correct": 2,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1431,37 +1485,43 @@
           "Player": "alexander",
           "Correct": 6,
           "Incorrect": 0,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": true
         },
         {
           "Player": "ryan",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 4,
           "Incorrect": 1,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "trace",
           "Correct": 4,
           "Incorrect": 1,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "billy",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "christian",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1472,37 +1532,43 @@
           "Player": "christian",
           "Correct": 4,
           "Incorrect": 1,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "alexander",
           "Correct": 3,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "billy",
           "Correct": 3,
           "Incorrect": 1,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "ryan",
           "Correct": 3,
           "Incorrect": 1,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 3,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "trace",
           "Correct": 3,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1513,37 +1579,43 @@
           "Player": "alexander",
           "Correct": 4,
           "Incorrect": 0,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": true
         },
         {
           "Player": "billy",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "ryan",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 3,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "trace",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "christian",
           "Correct": 2,
           "Incorrect": 1,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1554,37 +1626,43 @@
           "Player": "ryan",
           "Correct": 5,
           "Incorrect": 1,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": false
         },
         {
           "Player": "christian",
           "Correct": 4,
           "Incorrect": 2,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "alexander",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "trace",
           "Correct": 3,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "billy",
           "Correct": 2,
           "Incorrect": 4,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     },
@@ -1595,42 +1673,49 @@
           "Player": "christian",
           "Correct": 6,
           "Incorrect": 0,
-          "WonWeek": true
+          "WonWeek": true,
+          "PerfectWeek": true
         },
         {
           "Player": "billy",
           "Correct": 4,
           "Incorrect": 1,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "trace",
           "Correct": 3,
           "Incorrect": 1,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "alexander",
           "Correct": 2,
           "Incorrect": 3,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "ryan",
           "Correct": 2,
           "Incorrect": 4,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         },
         {
           "Player": "stup",
           "Correct": 2,
           "Incorrect": 4,
-          "WonWeek": false
+          "WonWeek": false,
+          "PerfectWeek": false
         }
       ]
     }
   },
   "weeklyWinsAvailable": true,
+  "lowestWinningTotal": 65,
   "historical": [
     {
       "Season": "2023",

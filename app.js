@@ -29,7 +29,7 @@ function render(data) {
   document.getElementById("updated").textContent = `Last updated: ${data.updated}`;
   document.getElementById("week-label").textContent = data.currentWeek || "Season";
   document.getElementById("possible-points-note").textContent = data.possiblePointsAvailable
-    ? "Starting max: the most points a player could have scored with all 272 games unplayed. Still possible max: points already earned plus the best case from games left. Still available: points left to earn. Conflicting picks in one game count once. A player is eliminated only if they can no longer tie the leader."
+    ? `Starting max: the most points a player could have scored with all 272 games unplayed. Still possible max: points already earned plus the best case from games left. Still available: points left to earn. Conflicting picks in one game count once. A player is eliminated only if they can no longer tie the leader. "Long shot" means they can still catch the leader, but their best case is below the lowest winning total in past seasons${data.lowestWinningTotal ? ` (${data.lowestWinningTotal} points)` : ""}.`
     : `Maximum points and elimination status are unavailable until the full 2026 schedule is saved (currently ${data.scheduleGameCount || 0} of 272 games). Run the full ESPN refresh to load it.`;
 
   renderTable(document.getElementById("leaderboard-table"), [
@@ -37,10 +37,11 @@ function render(data) {
     { key: "Player", label: "Player", format: value => playerLabel(value) },
     { key: "Points", label: "Points" },
     { key: "Correct", label: "Correct" },
-    { key: "Graded", label: "Graded" },
+    { key: "Graded", label: "Played" },
     { key: "Accuracy", label: "Accuracy", format: formatPct },
     { key: "PointsBack", label: "Back" },
     { key: "WeeksWon", label: "Weeks won", format: value => value == null ? "—" : value },
+    { key: "PerfectWeeks", label: "Perfect weeks", format: value => value == null ? "—" : value },
     { key: "StartingMax", label: "Starting max", format: value => value == null ? "—" : value },
     { key: "MaxPossible", label: "Still possible max", format: value => value == null ? "—" : value },
     { key: "PointsRemaining", label: "Still available", format: value => value == null ? "—" : value },
@@ -73,12 +74,12 @@ function render(data) {
     const week = weeklyRecords[recordFilter.value];
     document.getElementById("weekly-record-note").textContent = !week
       ? "No weekly results available yet."
-      : `${week.Complete ? "Final results." : "Results are not final or cannot be verified against the full schedule."} Record is correct–incorrect picks; NFL ties count as incorrect. Tied top scorers each win the week. Weeks won counts final weeks only.`;
+      : `${week.Complete ? "Final results." : "Results are not final or cannot be verified against the full schedule."} Record is correct–incorrect picks; NFL ties count as incorrect. Tied top scorers each win the week. A perfect week is a final week with every played pick correct. Weeks won and perfect weeks count final weeks only.`;
     renderTable(document.getElementById("weekly-record-table"), [
       { key: "Player", label: "Player", format: value => playerLabel(value) },
       { key: "Correct", label: "Record (correct–incorrect)", format: (value, row) => `${value}–${row.Incorrect}` },
       { key: "Correct", label: "Points" },
-      { key: "WonWeek", label: "Weekly result", format: value => value ? "Winner" : "—" }
+      { key: "WonWeek", label: "Weekly result", format: (value, row) => [value ? "Winner" : "", row.PerfectWeek ? "Perfect week" : ""].filter(Boolean).join(" · ") || "—" }
     ], week?.Records || []);
   };
   recordFilter.onchange = renderWeeklyRecords;
